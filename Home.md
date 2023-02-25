@@ -1,1 +1,2 @@
-Welcome to the OpenDTU_Wireguard wiki!
+## Special About This Fork
+Added Wireguard support such that one can use a VPS or remote server instead of RPI. Moreover, a hardcoded polling of the Shelly 3EM is implemented polling every 5 sec the Rest API of the Shelly and publish is to the same mqtt server (see MqttHandleShelly3EMClass in src)
